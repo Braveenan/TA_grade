@@ -1,0 +1,1 @@
+python organize_student_submissions.py "/path/to/input" "/path/to/output"

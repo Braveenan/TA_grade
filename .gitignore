@@ -1,0 +1,37 @@
+# ==============================
+# Project folders to ignore
+# ==============================
+
+# Ignore Jupyter c folders anywhere
+**/.ipynb_checkpoints/
+
+# ==============================
+# File type ignores
+# ==============================
+
+# Ignore all .t files
+*.t
+
+# Ignore all .log files
+*.log
+
+# Ignore all .pt files
+*.pt
+
+# Ignore all .out files
+*.out
+
+# Ignore Python cache files
+*.pyc
+**/*.pyc
+__pycache__/
+**/__pycache__/
+
+# ==============================
+# macOS system files
+# ==============================
+
+# Ignore .DS_Store files
+.DS_Store
+**/.DS_Store
+
